@@ -102,4 +102,3 @@ A criação de um sistema com muitas classes e arquivos avulsos devem ser ponder
 
 Sabendo que qualidade e seus atributos é a base para as estratégias e decisões de design da arquitetura. O padrão de arquitetura MVC foi a solução mais satisfatória para atender a qualidade esperada do sistema. Sistema este que devera ser desenvolvido na linguagem android, visando uma interface que seja interativa e fácil de se usar.
 
-[abc](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/wiki/Gr%C3%A1fico-Burndown)
