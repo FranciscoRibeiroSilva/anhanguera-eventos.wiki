@@ -5,9 +5,7 @@
 * 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
     * 1.2 [Escopo](#12-escopo)
-    * 1.3 [Definições, Acrônimos e Abreviações](#13-definições-acrônimos-e-abreviações)
-    * 1.4 [Referências](#14-referências)
-    * 1.5 [Visão Geral](#15-visão-geral)
+    * 1.3 [Visão Geral](#15-visão-geral)
 * 2. [Representação da Arquitetura](#2-representação-da-arquitetura)
 * 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)
 
@@ -41,7 +39,7 @@ Este documento apresenta uma visão geral abrangente do projeto, projeto esse pe
 Este documento se aplica ao sistema de gerenciamento de eventos [Anhanguera Eventos](http://anhangueraeventos.herokuapp.com/login)
 
 
-### 1.5 Visão Geral
+### 1.3 Visão Geral
 
 Foi utilizado uma das metodologias ágeis no processo de desenvolvimento de software, mas precisamente o Scrum. No Scrum, os projetos são divididos em ciclos, chamados de Sprints, nossas sprints ficaram determinadas no tempo de um semana cada, a cada semana(sprint) apresentávamos um pedaço do sistema a ser desenvolvido, no total foram treze sprints.
 A arquitetura escolhida que melhor solucionou nossos problemas e necessidades, foi a MVC(ModelView Controller), que separa a aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). 
