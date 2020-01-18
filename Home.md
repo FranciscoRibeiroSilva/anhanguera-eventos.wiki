@@ -30,27 +30,22 @@
 
 ## 1. Introdução
 
-Uma vez terminada a elicitação de requisitos de um sistema, obtém-se a necessidade de se ter uma solução de como deve ser estruturado o software de modo que venha atender as restrições e funcionalidades que o software necessita. E esta solução se defini em partes neste documento de arquitetura de software.
 
 ### 1.1 Finalidade
 
-Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
+Este documento apresenta uma visão geral abrangente do projeto, projeto esse pertencente as disciplinas de Engenharia de Software e Programação III do IV período do curso de Ciência da Computação, da Universidade Estadual do Piauí. Sua intenção é transmitir as decisões significativas que foram tomadas e efetuadas ao decorrer do tempo de trabalho.
+
 
 ### 1.2 Escopo
 
-Este Documento de Arquitetura de Software se aplica ao aplicativo DroidMetronome.
+Este documento se aplica ao sistema de gerenciamento de eventos [Anhanguera Eventos](http://anhangueraeventos.herokuapp.com/login)
 
-### 1.3 Definições, Acrônimos e Abreviações
-
-Elicitação: Técnica de obtenção de dados junto aos usuários detentores das informações.
-
-### 1.4 Referências
-
-Documento de Especificação de Objetivos e Requisitos (EOR) : https://github.com/gabrielaimeeg/DroidMetronome/wiki/Documento%20de%20Especifica%C3%A7%C3%A3o%20de%20Objetivos%20e%20Requisitos%20(EOR)
 
 ### 1.5 Visão Geral
 
-Apos a definição da finalidade e escopo deste documento, abaixo vamos estar descrevendo a arquitetura escolhida que melhor soluciona os problemas e necessidade encontrados neste projeto. Assim vamos estar apresentando em 5 visões sendo elas casos de uso, lógica, processo, implantação e implementação.
+Foi utilizado uma das metodologias ágeis no processo de desenvolvimento de software, mas precisamente o Scrum. No Scrum, os projetos são divididos em ciclos, chamados de Sprints, nossas sprints ficaram determinadas no tempo de um semana cada, a cada semana(sprint) apresentávamos um pedaço do sistema a ser desenvolvido, no total foram treze sprints.
+A arquitetura escolhida que melhor solucionou nossos problemas e necessidades, foi a MVC(ModelView Controller), que separa a aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). 
+
 
 ## 2. Representação da Arquitetura
 
