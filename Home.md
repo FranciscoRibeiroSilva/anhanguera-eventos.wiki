@@ -54,7 +54,7 @@ Camadas:
 [Model](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/tree/master/src/models)
 
 
-#(daqui para baixo está a fazer...)
+# (daqui para baixo está a fazer...)
 ## 3. Visão de implantação
 
 O sistema é construído na linguagem java ,com o foco voltado para dispositivos android.
