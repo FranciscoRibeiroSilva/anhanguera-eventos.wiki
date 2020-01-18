@@ -5,22 +5,11 @@
 * 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
     * 1.2 [Escopo](#12-escopo)
-    * 1.3 [Visão Geral](#15-visão-geral)
-* 2. [Representação da Arquitetura](#2-representação-da-arquitetura)
-* 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)
+    * 1.3 [Visão Geral](#13-visão-geral)
+* 2. [Visão Lógica](#2-visão-lógica)
+    * 2.1 [Visão Geral](#21-visão-geral)
+* 3. [Visão de Processos](#3-visão-de-implantação)
 
-* 4. [Visão Lógica](#5-visão-lógica)
-    * 4.1 [Visão Geral](#51-visão-geral)
-    * 4.2 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)
-
-* 5. [Visão de Implantação](#7-visão-de-implantação)
-* 6. [Visão de Implementação](#8-visão-de-implementação)
-    * 6.1 [Visão Geral](#81-visão-geral)
-    * 6.2 [Camadas](#82-camadas)
-    * 6.2.1 [View](#821-view)
-    * 6.2.2 [Model](#822-model) 
-    * 6.2.3 [Controller](#823-controller)
-* 7. [Tamanho](#10-tamanho-e-desempenho)
 * 8. [Qualidade](#11-qualidade)
 
 
@@ -45,99 +34,26 @@ Foi utilizado uma das metodologias ágeis no processo de desenvolvimento de soft
 A arquitetura escolhida que melhor solucionou nossos problemas e necessidades, foi a MVC(ModelView Controller), que separa a aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). 
 
 
-## 2. Representação da Arquitetura
 
-Este documento apresenta a arquitetura como uma série de visões: visão de casos de uso, visão lógica, visão de processos, visão de implantação e visão de implementação. Essas visões são apresentadas como modelos e utilizam a Linguagem Unificada de Modelagem (UML).
 
-## 3. Metas e Restrições de Arquitetura
+## 2. Visão Lógica
 
-Existem algumas restrições de requisito e de sistema principais que têm uma relação significativa com a arquitetura. São elas:
+### 2.1 Visão Geral
 
-| Referencia | Descrição |
-|------------|-----------|
-|RSEG1|Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão.|
-|RUS3|Os sons das batidas, vibrações e luzes LED podem ocorrer individuais ou simultaneamente.|
-|RIHC1|Não é aceito nenhum nenhuma que contenha caracteres especiais, não possui suporte para entradas via teclado. As entradas que precisam ser fornecidas serão inseridas através de parâmetros pré-definidos.|
-|RIEX1|O software do sistema deve ser integrado com as redes sociais e publicar (com a devida autorização do usuário) nelas a utilização do sistema pelo usuário.|
-|RDES1|O sistema não pode travar/encerrar o processo com frequência.|
-|RSEG1|Ao se conectar com as redes sociais e for ser feita alguma publicação, sempre pedir permissão.|
-|RSEG2|Pedir permissão apenas para postar no mural de sua conta social.|
-|RSEG3|Não invadir dados de aplicações que estão integradas ao metrônomo.|
-|RSEG4|Não acessar as redes sociais sem a devida autorização.|
-|RSEG5|Não compartilhar dados com as redes integradas.|
-
-## 4. Visão de Casos de Uso
-![Diagrama_de_Caso_de_Uso](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20caso%20de%20uso.png)
-
-| Cor | Descrição |
-|-----|-----------|
-|Amarela|função primária do sistema de inicialização
-|Cinza|primeira iteração do SCRUM
-|Azul|segunda iteração do SCRUM
-|Vermelha|primeira iteração do PMBOK
-|Verde|segunda iteração do PMBOK
-
-### 4.1 Realizações de Casos de Uso
-
-|Caso de uso | Descrição |
-|------------|-----------|
-|CSU1|Neste caso de uso, o usuário inicializa o sistema DroidMetronome.
-|CSU2| Neste caso de uso, inicia-se as batidas do metrônomo com as configurações selecionadas pelo usuário.
-|CSU3| Neste caso de uso, o usuário define a divisão quantitativa de pulsos e repousos em uma composição musical.
-|CSU4| Este caso de uso ocorre quando o usuário precisa modificar a velocidade dos batimentos do metrônomo, sendo estes medidos em BPM (batidas por minuto).
-|CSU5| Neste caso de uso, o usuário terá a possibilidade de selecionar alguns sons pré-definidos. Estes sons estarão já no “.apk”, de forma que o usuário possa selecionar o que mais lhe agradar. 
-|CSU6| Neste caso de uso, o usuário terá a possibilidade de definir um tempo para a duração das batidas.
-|CSU7| Neste caso de uso, o usuário poderá definir uma figura rítmica, sendo esta uma parte fundamental para o funcionamento de um metrônomo, sendo este o responsável por definir a duração do compasso.
-|CSU8| Neste caso de uso, o usuário poderá abrir as configurações mais avançadas do sistema. Estas configurações são visualizar informações, definir os modos vibratórios, LED, auto-lock e integrar com as redes sociais.
-|CSU9| Neste caso de uso, o usuário poderá obter algumas informações a respeito do sistema “DroidMetronome”. 
-
-## 5. Visão Lógica
-
-Descreve as classes mais importantes, sua organização em pacotes e subsistemas de serviço, e a organização desses subsistemas em camadas.
-
-### 5.1 Visão Geral
-
-A visão geral do DroidMetronome é composta por 3 pacotes:
+A visão geral do Anhanguera Eventos é composta por 3 pacotes:
 - View: Este não esta preocupado em como a informação foi obtida ou onde ela foi obtida, apenas exibe a informação ao usuário.
 - Controller: Este determina o fluxo de apresentação servindo como uma camada intermediária, ou seja, o intercessor entre o View e o Model.
 - Model: Este é responsável por tudo oque a aplicação ira fazer. Modelando os dados e o comportamento do sistema, bem como preocupa com o armazenamento, manipulação e geração de dados, sendo um encapsulador de dados e de comportamento independente da apresentação (view).
 
-![Camadas_MVC](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Representa%C3%A7%C3%A3o%20da%20Arquitetura%20-%20MVC.png)
+Camadas: 
 
-### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+[View](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/tree/master/views)
 
-![Diagrama_de_Classes_DroidMetronome](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/master/Projeto/anexos/DroidMetronome_Diagrama%20de%20classes.png)
+[Controller](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/tree/master/src/controllers)
 
-Pacote - View
+[Model](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/tree/master/src/models)
 
-|Classe | Descrição | Atributos Principais |
-|-------|-----------|----------------------|
-|MainActivity|Interface onde o usuário realiza a entrada de dados|executer, inExecution, npBPM, npQntBatidas
-|ActionBarActivity|Interface da plataforma android|
-|ConfiguracoesActivity||field
-
-Pacote - Control
-
-|Classe | Descrição | Atributos Principais |
-|-------|-----------|----------------------|
-|Executer| Responsavel para o preparamento e execução do compasso|compasso
-|Thread|Interface de thread|
-|FrontConversor|Responsavel pela conversão dos dados da interface frontEnd para BackEnd|som, frequenciaBPM, quantidadeBatidas, figuraRitimica, tempoMinutos
-
-Pacote - Model
-
-|Classe | Descrição | Atributos Principais |
-|-------|-----------|----------------------|
-|Compasso|Thread que assume o papel de armazenamento dos atributos e execuções dos sons|som,frequenciaBPM,stopNow,iguraRitimica,tempoMinutos
-|AudioPlayer|Executor do som quando chamado pela classe compasso|somAlto, somBaixo, sound, batidasMaximo, batidasAtual, idSom
-
-## 6. Visão de Processos
-
-O sistema é gerenciado por meio de processos, esses processos podem ser divididos com base na sua capacidade de influência para o sistema como um todo, podendo ser classificados em dois tipos : 
-* Processos leves: São processos de baixa importância dentro do sistema, tais como threads de baixa prioridade criadas para processamento paralelo.
-* Processos pesados: São processos de alto impacto dentro do sistema como um todo, em que o má gerenciamento pode comprometer outras áreas do sistema ,tais como threads criadas para a interação com o usuário. 
-
-## 7. Visão de Implantação
+## 3. Visão de implantação
 
 O sistema é construído na linguagem java ,com o foco voltado para dispositivos android.
 A linguagem java utiliza de máquinas virtuais para executar o sistema nas mais diversas plataformas (mobile, tablets, entre outros).
