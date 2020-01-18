@@ -54,14 +54,13 @@ Camadas:
 [Model](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/tree/master/src/models)
 
 
-# (daqui para baixo está a fazer...)
+
 ## 3. Visão de implantação
 
-O sistema é construído na linguagem java ,com o foco voltado para dispositivos android.
-A linguagem java utiliza de máquinas virtuais para executar o sistema nas mais diversas plataformas (mobile, tablets, entre outros).
-As máquinas virtuais interpretam o código e executam as instruções nele contidas diretamente nos sistemas, como no diagrama abaixo:
-
-![](https://raw.githubusercontent.com/gabrielaimeeg/DroidMetronome/204fde3fa07d78a0988f570cb436db2603119bca/Projeto/anexos/DroidMetronome_Diagrama%20de%20Implanta%C3%A7%C3%A3o.jpg)
+O sistema foi construído na linguagem JavaScript, com a linguagem de marcação de texto HTML, junto ao Handlebars, que processa os templates das páginas dinamicamente.
+O banco de dados escolhido foi o PostgreSQL, NodeJS para inicialização de servidor localmente(localhost:8081), e o Heroku para fazer a hospedagem online do nosso sistema.
+# (daqui para baixo está a fazer...)
+Segue as bibliotecas usadas;
 
 ## 8. Visão de Implementação
 
