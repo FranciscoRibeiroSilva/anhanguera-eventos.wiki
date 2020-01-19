@@ -1,0 +1,1 @@
+[Termos de uso](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/blob/master/docs/Termos%20e%20condi%C3%A7%C3%B5es%20de%20uso%20do%20Anhang%C3%BCera%20Eventos.pdf)
