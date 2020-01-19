@@ -1,4 +1,4 @@
-## ## Todas as 13 sprints do projeto
+## Todas as 13 sprints do projeto
 
 [1ª Sprint Backlog](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/blob/master/docs/Sprints/1-Sprint%20Backlog/1-SPRINT.pdf)
 
