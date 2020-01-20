@@ -13,9 +13,11 @@
  
 * 4. [Visão de Implementação](#4-visão-de-implementação)
 
-* 5. [Tamanho e desempenho](#5-tamanho-e-desempenho)
+* 5. [Casos de teste](#5-visão-de-implementação)
 
-* 6. [Qualidade](#6-qualidade)
+* 6. [Tamanho e desempenho](#6-tamanho-e-desempenho)
+
+* 7. [Qualidade](#7-qualidade)
 ------------------------------------
 
 ## 1. Introdução
@@ -105,13 +107,16 @@ As classes da camada view são responsáveis apenas pelo front-end do sistema.
 As classes da camada model são as classes atômicas e as classes compostas essenciais para construção do sistema.
 As classes da camada controller são responsáveis pela construção do back-end do sistema.
 
-## 5. Tamanho e Desempenho
+## 5. Casos de teste
+* [documento com os casos]()
+
+## 6. Tamanho e Desempenho
 
 O sistema Anhanguera Eventos possui tamanho em disco de 10.231.808 bytes, sem o "node_modules" e é desenvolvido para criar, gerenciar e participar de eventos. 
 
 A criação de um sistema com muitas classes e arquivos avulsos devem ser ponderados de forma a não afetar (ou afetar o mínimo possível) o desempenho do sistema em execução.
 
-## 6. Qualidade
+## 7. Qualidade
 
 Sabendo que qualidade e seus atributos é a base para as estratégias e decisões de design. O padrão de arquitetura MVC foi a solução mais satisfatória para atender a qualidade esperada do sistema. Sistema este que foi desenvolvido para browsers, visando uma interface que seja interativa e fácil de se usar.
 
