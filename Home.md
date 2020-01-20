@@ -15,9 +15,14 @@
 
 * 5. [Casos de teste](#5-casos-de-teste)
 
-* 6. [Tamanho e desempenho](#6-tamanho-e-desempenho)
+* 6. [Scrum](#6-scrum)
+   * 6.1 [Product Backlog](#61-product-backlog)
+   * 6.2 [Sprint Backlog](#62-sprint-backlog)
 
-* 7. [Qualidade](#7-qualidade)
+
+* 7. [Tamanho e desempenho](#7-tamanho-e-desempenho)
+
+* 8. [Qualidade](#8-qualidade)
 ------------------------------------
 
 ## 1. Introdução
@@ -110,13 +115,19 @@ As classes da camada controller são responsáveis pela construção do back-end
 ## 5. Casos de teste
 * [documento com os casos](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/blob/master/docs/Casos%20de%20teste/Casos%20de%20teste.pdf)
 
-## 6. Tamanho e Desempenho
+## 6. Scrum
+### 6.1 Product Backlog
+[Todos os 3 product backlog](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/wiki/Product-Backlog)
+### 6.2 Sprint Backlog
+[Todas as 13 sprints backlog](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/wiki/Sprints)
+
+## 7. Tamanho e Desempenho
 
 O sistema Anhanguera Eventos possui tamanho em disco de 10.231.808 bytes, sem o "node_modules" e é desenvolvido para criar, gerenciar e participar de eventos. 
 
 A criação de um sistema com muitas classes e arquivos avulsos devem ser ponderados de forma a não afetar (ou afetar o mínimo possível) o desempenho do sistema em execução.
 
-## 7. Qualidade
+## 8. Qualidade
 
 Sabendo que qualidade e seus atributos é a base para as estratégias e decisões de design. O padrão de arquitetura MVC foi a solução mais satisfatória para atender a qualidade esperada do sistema. Sistema este que foi desenvolvido para browsers, visando uma interface que seja interativa e fácil de se usar.
 
