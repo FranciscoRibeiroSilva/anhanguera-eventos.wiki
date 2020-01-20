@@ -1,4 +1,4 @@
-# Bem vindo ao wiki do Anhanguera eventos!(em desenvolvimento)
+# Bem vindo ao wiki do Anhanguera eventos!
 =========================================================
 
 
