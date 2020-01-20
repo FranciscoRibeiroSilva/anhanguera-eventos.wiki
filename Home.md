@@ -108,7 +108,7 @@ As classes da camada model são as classes atômicas e as classes compostas esse
 As classes da camada controller são responsáveis pela construção do back-end do sistema.
 
 ## 5. Casos de teste
-* [documento com os casos]()
+* [documento com os casos](https://github.com/FranciscoRibeiroSilva/anhanguera-eventos/blob/master/docs/Casos%20de%20teste/Casos%20de%20teste.pdf)
 
 ## 6. Tamanho e Desempenho
 
