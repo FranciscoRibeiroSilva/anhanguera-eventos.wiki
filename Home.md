@@ -13,7 +13,7 @@
  
 * 4. [Visão de Implementação](#4-visão-de-implementação)
 
-* 5. [Casos de teste](#5-visão-de-implementação)
+* 5. [Casos de teste](#5-casos-de-teste)
 
 * 6. [Tamanho e desempenho](#6-tamanho-e-desempenho)
 
