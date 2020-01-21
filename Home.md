@@ -138,6 +138,7 @@ Sabendo que qualidade e seus atributos é a base para as estratégias e decisõe
 ## 9. Pendências
 
 ### Pendências do projeto
+Itens Programados do qual não conseguimos realiza-los
 
 * Emita um certificado para cada atividade
 * Defina limite de atividades por participante
