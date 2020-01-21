@@ -23,6 +23,8 @@
 * 7. [Tamanho e desempenho](#7-tamanho-e-desempenho)
 
 * 8. [Qualidade](#8-qualidade)
+
+* 9. [Pendências](#9-pendencias)
 ------------------------------------
 
 ## 1. Introdução
@@ -130,6 +132,11 @@ A criação de um sistema com muitas classes e arquivos avulsos devem ser ponder
 ## 8. Qualidade
 
 Sabendo que qualidade e seus atributos é a base para as estratégias e decisões de design. O padrão de arquitetura MVC foi a solução mais satisfatória para atender a qualidade esperada do sistema. Sistema este que foi desenvolvido para browsers, visando uma interface que seja interativa e fácil de se usar.
+
+
+## 9. Pendências
+
+ggh
 
 
 
