@@ -148,7 +148,6 @@ Sabendo que qualidade e seus atributos é a base para as estratégias e decisõe
 * Gere relatórios personalizados em Excel/PDF
 * Código de autenticidade para evitar fraudes
 * Os participantes podem baixá os certificados sozinhos após o evento
-* Diferentes certificados para diferentes atividades
 * Crie certificados para comissão, palestrantes e prêmios
 
 
