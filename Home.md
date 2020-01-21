@@ -24,7 +24,8 @@
 
 * 8. [Qualidade](#8-qualidade)
 
-* 9. [Pendências](#9-pendencias)
+* 9. [Pendências](#9-pendências)
+
 ------------------------------------
 
 ## 1. Introdução
@@ -136,7 +137,18 @@ Sabendo que qualidade e seus atributos é a base para as estratégias e decisõe
 
 ## 9. Pendências
 
-ggh
+### Pendências do projeto
 
+* Emita um certificado para cada atividade
+* Defina limite de atividades por participante
+* Gerencie o choque de horário dos participantes
+* Determine valores de acordo com a data
+* Notifique os participantes por e-mail
+* Visualize os pagamentos em tempo real
+* Gere relatórios personalizados em Excel/PDF
+* Código de autenticidade para evitar fraudes
+* Os participantes podem baixá os certificados sozinhos após o evento
+* Diferentes certificados para diferentes atividades
+* Crie certificados para comissão, palestrantes e prêmios
 
 
